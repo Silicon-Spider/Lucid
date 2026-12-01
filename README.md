@@ -493,7 +493,7 @@ appears at the prompt.
 
 ## Credits and licence
 
-Lucid is free software under the [GNU General Public License, version 3](LICENSE).
+Lucid is free software under the [GNU Affero General Public License, version 3](LICENSE).
 
 It is built on:
 
