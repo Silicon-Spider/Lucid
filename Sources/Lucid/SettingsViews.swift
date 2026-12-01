@@ -835,7 +835,7 @@ struct AboutTab: View {
             } header: {
                 Text("Built with")
             } footer: {
-                SectionNote("Lucid is free software under the GNU General Public License, version 3.")
+                SectionNote("Lucid is free software under the GNU Affero General Public License, version 3.")
             }
         }
         .formStyle(.grouped)

@@ -307,7 +307,7 @@ const pages = {
     return `<h2>Lucid</h2><div class="card">${line("Version", state.app.version)}${line("Running on", state.app.system)}
         <div class="row small" style="font-size:13px">Lucid turns speech into clean text. Everything runs on this computer: no audio and no text is sent anywhere.</div></div>
       <h2>Built with</h2><div class="card">${line("Speech recognition", "Whisper large-v3-turbo")}${line("Cleanup", "S1-mini by Superwhisper")}${line("Cleanup at Medium", "Qwen 3.5 4B")}${line("Engines", "whisper.cpp and llama.cpp")}</div>
-      <p class="note">Lucid is free software under the GNU General Public License, version 3.</p>`;
+      <p class="note">Lucid is free software under the GNU Affero General Public License, version 3.</p>`;
   },
 };
 
