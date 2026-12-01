@@ -42,7 +42,7 @@ self-corrections already removed. Everything runs on the Mac. No audio or text l
 - The app must therefore build with `swift build`, use only system frameworks, and take
   no Swift package dependencies.
 - Fully local. The only network use is the one-time model download.
-- Licence: GPLv3, already in the repository. whisper.cpp and llama.cpp are MIT licensed
+- Licence: AGPLv3, already in the repository. whisper.cpp and llama.cpp are MIT licensed
   and run as separate processes.
 
 ## 4. Architecture

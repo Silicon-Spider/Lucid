@@ -793,7 +793,7 @@ struct AboutTab: View {
             } header: {
                 Text("Built with")
             } footer: {
-                Text("Lucid is free software under the GNU General Public License, version 3.")
+                Text("Lucid is free software under the GNU Affero General Public License, version 3.")
             }
         }
         .formStyle(.grouped)
@@ -1494,7 +1494,7 @@ Then by hand, with Lucid running:
 
 ## Credits and licence
 
-Lucid is free software under the [GNU General Public License, version 3](LICENSE).
+Lucid is free software under the [GNU Affero General Public License, version 3](LICENSE).
 
 It is built on:
 
